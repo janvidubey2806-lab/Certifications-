@@ -1,3 +1,2 @@
-# Certifications-
-✔️
-Knowledge of computer basics 
+✅Computer Basic Certifications-
+✔️ Knowledge of computer basics 
